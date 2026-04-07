@@ -1,0 +1,17 @@
+Breast Cancer Model Results:
+Accuracy: 0.9649122807017544
+Precision: 0.958904109589041
+Recall: 0.9859154929577465
+F1 Score: 0.9722222222222222
+Confusion Matrix:
+ [[40  3]
+ [ 1 70]]
+
+Diabetes Model Results:
+Accuracy: 0.7207792207792207
+Precision: 0.6071428571428571
+Recall: 0.6181818181818182
+F1 Score: 0.6126126126126126
+Confusion Matrix:
+ [[77 22]
+ [21 34]]
